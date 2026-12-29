@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rozic.co.il/sitemap.xml
